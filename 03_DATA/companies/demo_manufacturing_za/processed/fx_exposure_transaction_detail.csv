@@ -1,0 +1,20 @@
+Transaction_ID,Due_Date,Week_Start,Direction,Category,Counterparty,Currency,Amount_FC,FX_Rate_ZAR,Amount_ZAR_Base,Payment_Status
+MFG0061,2026-12-01,2026-11-30,Outflow,Imported Components,European Machinery Supplier 02,EUR,18530.58,20.15,373391.18700000003,Expected
+MFG0001,2026-12-01,2026-11-30,Inflow,Export Customer Receipt,International Distributor 04,USD,28202.05,17.65,497766.18249999994,Expected
+MFG0041,2026-12-01,2026-11-30,Outflow,Imported Components,Global Components Supplier 07,USD,20798.24,17.65,367088.936,Approved
+MFG0025,2026-12-09,2026-12-07,Inflow,Export Customer Receipt,International Distributor 03,USD,31603.57,17.65,557803.0105,Expected
+MFG0069,2026-12-10,2026-12-07,Outflow,Imported Components,European Machinery Supplier 05,EUR,24825.72,20.15,500238.258,Approved
+MFG0065,2026-12-20,2026-12-14,Outflow,Imported Components,Global Components Supplier 11,USD,20880.52,17.65,368541.17799999996,Approved
+MFG0057,2026-12-23,2026-12-21,Outflow,Imported Components,Global Components Supplier 08,USD,31297.08,17.65,552393.4619999999,Expected
+MFG0045,2026-12-28,2026-12-28,Outflow,Imported Components,European Machinery Supplier 11,EUR,15846.48,20.15,319306.572,Approved
+MFG0031,2027-01-02,2026-12-28,Inflow,Export Customer Receipt,European Industrial Buyer 02,EUR,31884.55,20.15,642473.6825,Approved
+MFG0085,2027-01-06,2027-01-04,Outflow,Imported Components,European Machinery Supplier 11,EUR,25503.6,20.15,513897.5399999999,Expected
+MFG0007,2027-01-16,2027-01-11,Inflow,Export Customer Receipt,European Industrial Buyer 02,EUR,19836.8,20.15,399711.51999999996,Approved
+MFG0037,2027-01-18,2027-01-18,Inflow,Export Customer Receipt,International Distributor 09,USD,28760.69,17.65,507626.1784999999,Approved
+MFG0073,2027-01-21,2027-01-18,Outflow,Imported Components,Global Components Supplier 09,USD,19971.64,17.65,352499.44599999994,Expected
+MFG0019,2027-01-24,2027-01-18,Inflow,Export Customer Receipt,European Industrial Buyer 04,EUR,29050.04,20.15,585358.306,Expected
+MFG0077,2027-01-28,2027-01-25,Outflow,Imported Components,European Machinery Supplier 08,EUR,19455.1,20.15,392020.26499999996,Approved
+MFG0049,2027-01-30,2027-01-25,Outflow,Imported Components,Global Components Supplier 08,USD,14031.16,17.65,247649.974,Approved
+MFG0081,2027-02-24,2027-02-22,Outflow,Imported Components,Global Components Supplier 02,USD,20326.13,17.65,358756.1945,Expected
+MFG0053,2027-02-26,2027-02-22,Outflow,Imported Components,European Machinery Supplier 01,EUR,26658.56,20.15,537169.9839999999,Approved
+MFG0013,2027-02-27,2027-02-22,Inflow,Export Customer Receipt,International Distributor 09,USD,33922.78,17.65,598737.0669999999,Pending

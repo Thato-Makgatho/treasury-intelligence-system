@@ -1,0 +1,21 @@
+﻿Check,Actual,Expected,Status,Note
+Source transaction IDs are unique,0,0 duplicates,PASS,
+Source records split into payments and collections,88 = 48 + 40,Source count = payment rows + collection rows,PASS,
+Payment transaction IDs reconcile,0 missing; 0 unexpected,0 missing and 0 unexpected,PASS,
+Collection transaction IDs reconcile,0 missing; 0 unexpected,0 missing and 0 unexpected,PASS,
+Cash forecast contains 13 weeks for each scenario,"Base=13, Downside=13, Upside=13",13 weeks per scenario,PASS,
+Base cash roll-forward reconciles,0 weekly arithmetic/roll-forward errors,0 errors,PASS,
+Unsettled payment value matches Base forecast outflows,"R13,999,999.97","R13,999,999.98",PASS,
+Unsettled collections value matches Base forecast inflows,"R16,199,999.73","R16,199,999.73",PASS,
+Payment detail reconciles to weekly due calendar,"R13,999,999.97","R13,999,999.97",PASS,
+Payment detail reconciles to category summary,"R13,999,999.97","R13,999,999.97",PASS,
+Payment exceptions are a subset of payment detail,0 unexpected exception IDs,0 unexpected exception IDs,PASS,
+Foreign-currency transaction IDs reconcile,19 expected; 19 produced,Exact ID match,PASS,
+FX weekly payables reconcile to transaction detail,"R4,882,953.00","R4,882,953.00",PASS,
+FX weekly receivables reconcile to transaction detail,"R3,789,475.95","R3,789,475.95",PASS,
+FX/liquidity bridge contains 13 weeks,13,13,PASS,
+FX/liquidity bridge cumulative arithmetic reconciles,0 errors,0 errors,PASS,
+FX shock impact reconciles to weekly net exposure,"R196,825.87","R196,825.87",PASS,Final cumulative bridge compared with aggregate net FX exposure; both rounded to cents using ROUND_HALF_UP.
+Revolving facility contains 13 weekly records,13,13,PASS,
+"Revolving facility debt, availability and cash arithmetic integrity",0 technical errors,0 technical errors,PASS,
+Facility liquidity-risk metrics reconcile to weekly schedule,0 breach weeks; maximum unfunded R0.00,0 breach weeks; maximum unfunded R0.00,PASS,"Liquidity breaches are reported as treasury risk outcomes, not technical model calculation failures."

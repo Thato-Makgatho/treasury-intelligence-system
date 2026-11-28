@@ -1,0 +1,36 @@
+﻿{
+    "schema_version":  "1.0",
+    "company":  {
+                    "company_id":  "demo_retail_za",
+                    "legal_name":  "Demo Retail Company",
+                    "industry":  "retail",
+                    "base_currency":  "ZAR",
+                    "timezone":  "Africa/Johannesburg"
+                },
+    "treasury":  {
+                     "forecast_horizon_weeks":  13,
+                     "opening_cash":  3500000.00,
+                     "minimum_liquidity":  2000000.00
+                 },
+    "fx":  {
+               "rates_to_base":  {
+                                     "ZAR":  1.0,
+                                     "USD":  17.50,
+                                     "EUR":  20.00
+                                 },
+               "depreciation_stress_pct":  0.15
+           },
+    "credit_facility":  {
+                            "enabled":  true,
+                            "facility_limit":  900000.00,
+                            "annual_interest_rate":  0.12
+                        },
+    "data":  {
+                 "input_format":  "csv",
+                 "transactions_file":  "03_DATA/companies/demo_retail_za/raw/transactions.csv"
+             },
+    "metadata":  {
+                     "data_classification":  "synthetic_demo",
+                     "assumptions_status":  "illustrative"
+                 }
+}

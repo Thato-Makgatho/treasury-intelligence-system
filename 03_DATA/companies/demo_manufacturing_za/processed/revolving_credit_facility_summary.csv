@@ -1,0 +1,2 @@
+﻿Scenario,Facility_Limit_ZAR,Minimum_Liquidity_ZAR,Annual_Interest_Rate,Peak_Facility_Balance_ZAR,Peak_Debt_Week,Total_Draws_ZAR,Total_Repayments_ZAR,Total_Interest_Expense_ZAR,Ending_Facility_Balance_ZAR,Ending_Available_Facility_ZAR,Lowest_Closing_Cash_ZAR,Lowest_Cash_Week,Weeks_Below_Minimum,Maximum_Unfunded_Shortfall_ZAR
+Downside,1500000.00,3000000.00,0.125,1200391.95,2027-02-22,1801051.72,600659.77,1609.50,1200391.95,299608.05,3000000.00,2026-12-21,0,0.00

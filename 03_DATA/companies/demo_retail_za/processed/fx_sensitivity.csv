@@ -1,0 +1,25 @@
+Currency,ZAR_Shock,Shock_Label,Weekly_Net_Exposure_Sum_ZAR,Change_In_ZAR_Value_ZAR,Interpretation
+EUR,-0.15,-15%,-2316933.8,347540.06999999995,Lower ZAR cost on net payable from ZAR appreciation
+EUR,-0.1,-10%,-2316933.8,231693.38,Lower ZAR cost on net payable from ZAR appreciation
+EUR,-0.05,-5%,-2316933.8,115846.69,Lower ZAR cost on net payable from ZAR appreciation
+EUR,0.0,0%,-2316933.8,-0.0,No change
+EUR,0.05,+5%,-2316933.8,-115846.69,Higher ZAR cost on net payable from ZAR depreciation
+EUR,0.1,+10%,-2316933.8,-231693.38,Higher ZAR cost on net payable from ZAR depreciation
+EUR,0.15,+15%,-2316933.8,-347540.06999999995,Higher ZAR cost on net payable from ZAR depreciation
+EUR,0.2,+20%,-2316933.8,-463386.76,Higher ZAR cost on net payable from ZAR depreciation
+USD,-0.15,-15%,-2104217.675,315632.65124999994,Lower ZAR cost on net payable from ZAR appreciation
+USD,-0.1,-10%,-2104217.675,210421.7675,Lower ZAR cost on net payable from ZAR appreciation
+USD,-0.05,-5%,-2104217.675,105210.88375,Lower ZAR cost on net payable from ZAR appreciation
+USD,0.0,0%,-2104217.675,-0.0,No change
+USD,0.05,+5%,-2104217.675,-105210.88375,Higher ZAR cost on net payable from ZAR depreciation
+USD,0.1,+10%,-2104217.675,-210421.7675,Higher ZAR cost on net payable from ZAR depreciation
+USD,0.15,+15%,-2104217.675,-315632.65124999994,Higher ZAR cost on net payable from ZAR depreciation
+USD,0.2,+20%,-2104217.675,-420843.535,Higher ZAR cost on net payable from ZAR depreciation
+PORTFOLIO_PARALLEL_SHOCK,-0.15,-15%,,663172.72125,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,-0.1,-10%,,442115.14749999996,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,-0.05,-5%,,221057.57374999998,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,0.0,0%,,0.0,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,0.05,+5%,,-221057.57374999998,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,0.1,+10%,,-442115.14749999996,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,0.15,+15%,,-663172.72125,Sum of currency-specific ZAR impacts; not a cross-currency net position
+PORTFOLIO_PARALLEL_SHOCK,0.2,+20%,,-884230.2949999999,Sum of currency-specific ZAR impacts; not a cross-currency net position

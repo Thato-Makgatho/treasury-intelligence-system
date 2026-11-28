@@ -1,0 +1,19 @@
+Metric,Value
+input_rows,100
+pending_included,12
+expected_included,47
+approved_included,41
+paid_excluded,0
+forecast_status_records,100
+eligible_outside_horizon,0
+forecast_transactions,100
+company_id,demo_retail_za
+company_name,Demo Retail Company
+industry,retail
+base_currency,ZAR
+forecast_start,2026-11-30
+forecast_weeks,13
+opening_cash_zar,3500000.0
+minimum_liquidity_zar,2000000.0
+downside_fx_depreciation_stress,0.15
+data_classification,synthetic_demo

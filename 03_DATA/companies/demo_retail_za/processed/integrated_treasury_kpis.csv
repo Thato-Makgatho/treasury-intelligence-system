@@ -1,0 +1,18 @@
+﻿Area,KPI,Value,Unit,Definition
+Cash Forecast,Base Week 13 Closing Cash,6099999.795000002,ZAR,Forecast closing cash in week 13.
+Cash Forecast,Base Weeks Below Minimum,0,weeks,Number of forecast weeks below the minimum liquidity threshold.
+Cash Forecast,Downside Week 13 Closing Cash,830509.7811249988,ZAR,Forecast closing cash in week 13.
+Cash Forecast,Downside Weeks Below Minimum,4,weeks,Number of forecast weeks below the minimum liquidity threshold.
+Cash Forecast,Upside Week 13 Closing Cash,7184654.368010001,ZAR,Forecast closing cash in week 13.
+Cash Forecast,Upside Weeks Below Minimum,0,weeks,Number of forecast weeks below the minimum liquidity threshold.
+Liquidity,RCF Peak Facility Balance,900000.00,ZAR,Maximum outstanding revolving facility balance in the downside simulation.
+Liquidity,RCF Total Interest Expense,3890.51,ZAR,Illustrative weekly interest expense over the forecast horizon.
+Liquidity,RCF Ending Available Facility,0.00,ZAR,Facility limit less ending drawn balance.
+FX Risk,USD Gross Payables,2104217.68,ZAR,USD payables translated at the illustrative USD/ZAR rate.
+FX Risk,EUR Gross Payables,2316933.80,ZAR,EUR payables translated at the illustrative EUR/ZAR rate.
+FX Risk,15% Net FX Cash Impact,663172.72,ZAR,"Cumulative additional rand cost from a parallel 15% depreciation, based on weekly net FX exposure."
+Integrated Liquidity,Lowest FX Adjusted Closing Cash,2998027.33,ZAR,Lowest Base-scenario weekly closing cash after cumulative FX shock impact.
+Integrated Liquidity,FX Adjusted Weeks Below Minimum,0,weeks,Number of FX-adjusted Base forecast weeks below the minimum liquidity threshold.
+Payments,Outstanding Payment Value,12400000.22,ZAR,Unsettled payment obligations in the payment monitoring report.
+Payments,Pending Approval Value,1955321.13,ZAR,Unsettled payments awaiting authorisation.
+Payments,Payment Exception Count,27,payments,Unique unsettled payments with one or more exception flags.

@@ -1,0 +1,19 @@
+Metric,Value
+input_rows,88
+pending_included,10
+expected_included,43
+approved_included,35
+paid_excluded,0
+forecast_status_records,88
+eligible_outside_horizon,0
+forecast_transactions,88
+company_id,demo_manufacturing_za
+company_name,Demo Manufacturing Company
+industry,manufacturing
+base_currency,ZAR
+forecast_start,2026-11-30
+forecast_weeks,13
+opening_cash_zar,5000000.0
+minimum_liquidity_zar,3000000.0
+downside_fx_depreciation_stress,0.18
+data_classification,synthetic_demo

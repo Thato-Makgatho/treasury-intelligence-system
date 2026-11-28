@@ -1,0 +1,89 @@
+﻿Transaction_ID,Direction,Category,Counterparty,Description,Currency,Amount_FC,Due_Date,Payment_Status
+MFG0021,Inflow,Manufacturing Contract,Contract Customer 03,Contract manufacturing receipt - synthetic demonstration,ZAR,320166.22,2026-11-30,Approved
+MFG0070,Outflow,Electricity and Utilities,Industrial Utilities Provider 08,Factory electricity and utilities - synthetic demonstration,ZAR,223809.26,2026-11-30,Approved
+MFG0001,Inflow,Export Customer Receipt,International Distributor 04,Export sales settlement - synthetic demonstration,USD,28202.05,2026-12-01,Expected
+MFG0041,Outflow,Imported Components,Global Components Supplier 07,Imported production components - synthetic demonstration,USD,20798.24,2026-12-01,Approved
+MFG0061,Outflow,Imported Components,European Machinery Supplier 02,Imported production components - synthetic demonstration,EUR,18530.58,2026-12-01,Expected
+MFG0038,Inflow,Domestic Distributor Receipt,Industrial Distributor 07,Domestic product settlement - synthetic demonstration,ZAR,543222.26,2026-12-05,Expected
+MFG0062,Outflow,Tax,South African Revenue Service 10,Tax payment - synthetic demonstration,ZAR,293041.79,2026-12-05,Pending
+MFG0029,Inflow,Domestic Distributor Receipt,Industrial Distributor 01,Domestic product settlement - synthetic demonstration,ZAR,334826.67,2026-12-06,Expected
+MFG0039,Inflow,Commercial Customer Receipt,Commercial Buyer 01,Industrial goods settlement - synthetic demonstration,ZAR,361795.75,2026-12-07,Approved
+MFG0002,Inflow,Manufacturing Contract,Contract Customer 05,Contract manufacturing receipt - synthetic demonstration,ZAR,344364.12,2026-12-09,Approved
+MFG0025,Inflow,Export Customer Receipt,International Distributor 03,Export sales settlement - synthetic demonstration,USD,31603.57,2026-12-09,Expected
+MFG0042,Outflow,Tax,South African Revenue Service 09,Tax payment - synthetic demonstration,ZAR,153426.01,2026-12-10,Expected
+MFG0069,Outflow,Imported Components,European Machinery Supplier 05,Imported production components - synthetic demonstration,EUR,24825.72,2026-12-10,Approved
+MFG0087,Outflow,Raw Materials,Local Raw Materials Supplier 10,Production raw materials - synthetic demonstration,ZAR,318611.96,2026-12-10,Approved
+MFG0064,Outflow,Maintenance,Plant Maintenance Contractor 01,Plant maintenance services - synthetic demonstration,ZAR,254831.34,2026-12-12,Pending
+MFG0030,Inflow,Domestic Distributor Receipt,Industrial Distributor 11,Domestic product settlement - synthetic demonstration,ZAR,436485.19,2026-12-13,Approved
+MFG0003,Inflow,Manufacturing Contract,Contract Customer 03,Contract manufacturing receipt - synthetic demonstration,ZAR,419465.80,2026-12-14,Approved
+MFG0024,Inflow,Manufacturing Contract,Contract Customer 05,Contract manufacturing receipt - synthetic demonstration,ZAR,468625.32,2026-12-14,Expected
+MFG0043,Outflow,Raw Materials,Local Raw Materials Supplier 08,Production raw materials - synthetic demonstration,ZAR,216151.91,2026-12-15,Expected
+MFG0060,Outflow,Raw Materials,Local Raw Materials Supplier 12,Production raw materials - synthetic demonstration,ZAR,406290.20,2026-12-16,Approved
+MFG0040,Inflow,Domestic Distributor Receipt,Industrial Distributor 07,Domestic product settlement - synthetic demonstration,ZAR,291680.18,2026-12-17,Approved
+MFG0055,Outflow,Electricity and Utilities,Industrial Utilities Provider 10,Factory electricity and utilities - synthetic demonstration,ZAR,151258.63,2026-12-20,Expected
+MFG0065,Outflow,Imported Components,Global Components Supplier 11,Imported production components - synthetic demonstration,USD,20880.52,2026-12-20,Approved
+MFG0071,Outflow,Freight and Logistics,Industrial Freight Company 09,Inbound freight and logistics - synthetic demonstration,ZAR,92188.87,2026-12-20,Expected
+MFG0082,Outflow,Raw Materials,Local Raw Materials Supplier 12,Production raw materials - synthetic demonstration,ZAR,576166.89,2026-12-21,Approved
+MFG0004,Inflow,Commercial Customer Receipt,Commercial Buyer 08,Industrial goods settlement - synthetic demonstration,ZAR,428950.38,2026-12-22,Approved
+MFG0044,Outflow,Electricity and Utilities,Industrial Utilities Provider 06,Factory electricity and utilities - synthetic demonstration,ZAR,389636.00,2026-12-22,Expected
+MFG0057,Outflow,Imported Components,Global Components Supplier 08,Imported production components - synthetic demonstration,USD,31297.08,2026-12-23,Expected
+MFG0035,Inflow,Domestic Distributor Receipt,Industrial Distributor 04,Domestic product settlement - synthetic demonstration,ZAR,364995.39,2026-12-24,Expected
+MFG0067,Outflow,Tax,South African Revenue Service 02,Tax payment - synthetic demonstration,ZAR,151680.59,2026-12-25,Approved
+MFG0045,Outflow,Imported Components,European Machinery Supplier 11,Imported production components - synthetic demonstration,EUR,15846.48,2026-12-28,Approved
+MFG0056,Outflow,Maintenance,Plant Maintenance Contractor 10,Plant maintenance services - synthetic demonstration,ZAR,167494.33,2026-12-28,Approved
+MFG0005,Inflow,Commercial Customer Receipt,Commercial Buyer 11,Industrial goods settlement - synthetic demonstration,ZAR,356195.74,2027-01-01,Expected
+MFG0031,Inflow,Export Customer Receipt,European Industrial Buyer 02,Export sales settlement - synthetic demonstration,EUR,31884.55,2027-01-02,Approved
+MFG0032,Inflow,Domestic Distributor Receipt,Industrial Distributor 05,Domestic product settlement - synthetic demonstration,ZAR,491685.65,2027-01-02,Pending
+MFG0076,Outflow,Maintenance,Plant Maintenance Contractor 08,Plant maintenance services - synthetic demonstration,ZAR,149169.71,2027-01-02,Expected
+MFG0016,Inflow,Manufacturing Contract,Contract Customer 12,Contract manufacturing receipt - synthetic demonstration,ZAR,455103.06,2027-01-04,Pending
+MFG0074,Outflow,Raw Materials,Local Raw Materials Supplier 09,Production raw materials - synthetic demonstration,ZAR,529999.98,2027-01-06,Pending
+MFG0085,Outflow,Imported Components,European Machinery Supplier 11,Imported production components - synthetic demonstration,EUR,25503.60,2027-01-06,Expected
+MFG0046,Outflow,Electricity and Utilities,Industrial Utilities Provider 03,Factory electricity and utilities - synthetic demonstration,ZAR,207188.74,2027-01-08,Expected
+MFG0006,Inflow,Commercial Customer Receipt,Commercial Buyer 07,Industrial goods settlement - synthetic demonstration,ZAR,371448.42,2027-01-09,Approved
+MFG0083,Outflow,Salaries and Wages,Manufacturing Payroll 07,Employee payroll - synthetic demonstration,ZAR,199857.94,2027-01-10,Expected
+MFG0028,Inflow,Manufacturing Contract,Contract Customer 06,Contract manufacturing receipt - synthetic demonstration,ZAR,488466.86,2027-01-11,Approved
+MFG0075,Outflow,Salaries and Wages,Manufacturing Payroll 03,Employee payroll - synthetic demonstration,ZAR,239461.38,2027-01-11,Expected
+MFG0047,Outflow,Tax,South African Revenue Service 03,Tax payment - synthetic demonstration,ZAR,293913.88,2027-01-13,Expected
+MFG0007,Inflow,Export Customer Receipt,European Industrial Buyer 02,Export sales settlement - synthetic demonstration,EUR,19836.80,2027-01-16,Approved
+MFG0015,Inflow,Domestic Distributor Receipt,Industrial Distributor 11,Domestic product settlement - synthetic demonstration,ZAR,413546.88,2027-01-16,Pending
+MFG0027,Inflow,Commercial Customer Receipt,Commercial Buyer 06,Industrial goods settlement - synthetic demonstration,ZAR,334237.70,2027-01-16,Expected
+MFG0033,Inflow,Domestic Distributor Receipt,Industrial Distributor 04,Domestic product settlement - synthetic demonstration,ZAR,320052.26,2027-01-16,Expected
+MFG0063,Outflow,Salaries and Wages,Manufacturing Payroll 09,Employee payroll - synthetic demonstration,ZAR,436949.54,2027-01-17,Expected
+MFG0037,Inflow,Export Customer Receipt,International Distributor 09,Export sales settlement - synthetic demonstration,USD,28760.69,2027-01-18,Approved
+MFG0008,Inflow,Manufacturing Contract,Contract Customer 10,Contract manufacturing receipt - synthetic demonstration,ZAR,368140.78,2027-01-19,Expected
+MFG0034,Inflow,Manufacturing Contract,Contract Customer 02,Contract manufacturing receipt - synthetic demonstration,ZAR,263136.46,2027-01-20,Expected
+MFG0073,Outflow,Imported Components,Global Components Supplier 09,Imported production components - synthetic demonstration,USD,19971.64,2027-01-21,Expected
+MFG0078,Outflow,Freight and Logistics,Industrial Freight Company 03,Inbound freight and logistics - synthetic demonstration,ZAR,162209.35,2027-01-21,Expected
+MFG0088,Outflow,Maintenance,Plant Maintenance Contractor 01,Plant maintenance services - synthetic demonstration,ZAR,93558.85,2027-01-21,Pending
+MFG0048,Outflow,Tax,South African Revenue Service 02,Tax payment - synthetic demonstration,ZAR,135781.60,2027-01-22,Expected
+MFG0022,Inflow,Domestic Distributor Receipt,Industrial Distributor 02,Domestic product settlement - synthetic demonstration,ZAR,318095.66,2027-01-23,Expected
+MFG0019,Inflow,Export Customer Receipt,European Industrial Buyer 04,Export sales settlement - synthetic demonstration,EUR,29050.04,2027-01-24,Expected
+MFG0023,Inflow,Commercial Customer Receipt,Commercial Buyer 12,Industrial goods settlement - synthetic demonstration,ZAR,461278.75,2027-01-28,Approved
+MFG0026,Inflow,Domestic Distributor Receipt,Industrial Distributor 10,Domestic product settlement - synthetic demonstration,ZAR,284692.22,2027-01-28,Expected
+MFG0077,Outflow,Imported Components,European Machinery Supplier 08,Imported production components - synthetic demonstration,EUR,19455.10,2027-01-28,Approved
+MFG0049,Outflow,Imported Components,Global Components Supplier 08,Imported production components - synthetic demonstration,USD,14031.16,2027-01-30,Approved
+MFG0009,Inflow,Manufacturing Contract,Contract Customer 06,Contract manufacturing receipt - synthetic demonstration,ZAR,337624.37,2027-01-31,Approved
+MFG0010,Inflow,Manufacturing Contract,Contract Customer 05,Contract manufacturing receipt - synthetic demonstration,ZAR,246971.80,2027-02-01,Approved
+MFG0014,Inflow,Commercial Customer Receipt,Commercial Buyer 03,Industrial goods settlement - synthetic demonstration,ZAR,348701.94,2027-02-02,Pending
+MFG0018,Inflow,Commercial Customer Receipt,Commercial Buyer 09,Industrial goods settlement - synthetic demonstration,ZAR,182758.26,2027-02-02,Expected
+MFG0020,Inflow,Domestic Distributor Receipt,Industrial Distributor 09,Domestic product settlement - synthetic demonstration,ZAR,451295.65,2027-02-05,Approved
+MFG0050,Outflow,Raw Materials,Local Raw Materials Supplier 06,Production raw materials - synthetic demonstration,ZAR,349924.63,2027-02-06,Expected
+MFG0079,Outflow,Maintenance,Plant Maintenance Contractor 08,Plant maintenance services - synthetic demonstration,ZAR,156393.40,2027-02-10,Expected
+MFG0084,Outflow,Freight and Logistics,Industrial Freight Company 06,Inbound freight and logistics - synthetic demonstration,ZAR,168714.38,2027-02-10,Pending
+MFG0011,Inflow,Manufacturing Contract,Contract Customer 12,Contract manufacturing receipt - synthetic demonstration,ZAR,415089.07,2027-02-11,Approved
+MFG0051,Outflow,Tax,South African Revenue Service 05,Tax payment - synthetic demonstration,ZAR,220980.79,2027-02-12,Expected
+MFG0086,Outflow,Maintenance,Plant Maintenance Contractor 04,Plant maintenance services - synthetic demonstration,ZAR,240741.47,2027-02-12,Expected
+MFG0054,Outflow,Freight and Logistics,Industrial Freight Company 09,Inbound freight and logistics - synthetic demonstration,ZAR,173175.48,2027-02-13,Expected
+MFG0036,Inflow,Domestic Distributor Receipt,Industrial Distributor 08,Domestic product settlement - synthetic demonstration,ZAR,330858.76,2027-02-15,Approved
+MFG0058,Outflow,Freight and Logistics,Industrial Freight Company 12,Inbound freight and logistics - synthetic demonstration,ZAR,189024.16,2027-02-15,Expected
+MFG0052,Outflow,Maintenance,Plant Maintenance Contractor 02,Plant maintenance services - synthetic demonstration,ZAR,139976.69,2027-02-18,Expected
+MFG0012,Inflow,Domestic Distributor Receipt,Industrial Distributor 09,Domestic product settlement - synthetic demonstration,ZAR,524831.63,2027-02-20,Expected
+MFG0066,Outflow,Electricity and Utilities,Industrial Utilities Provider 07,Factory electricity and utilities - synthetic demonstration,ZAR,133669.66,2027-02-21,Approved
+MFG0068,Outflow,Raw Materials,Local Raw Materials Supplier 07,Production raw materials - synthetic demonstration,ZAR,449711.68,2027-02-22,Expected
+MFG0072,Outflow,Raw Materials,Local Raw Materials Supplier 05,Production raw materials - synthetic demonstration,ZAR,450432.04,2027-02-22,Approved
+MFG0080,Outflow,Raw Materials,Local Raw Materials Supplier 02,Production raw materials - synthetic demonstration,ZAR,350056.82,2027-02-22,Approved
+MFG0081,Outflow,Imported Components,Global Components Supplier 02,Imported production components - synthetic demonstration,USD,20326.13,2027-02-24,Expected
+MFG0017,Inflow,Manufacturing Contract,Contract Customer 05,Contract manufacturing receipt - synthetic demonstration,ZAR,331734.58,2027-02-26,Expected
+MFG0053,Outflow,Imported Components,European Machinery Supplier 01,Imported production components - synthetic demonstration,EUR,26658.56,2027-02-26,Approved
+MFG0013,Inflow,Export Customer Receipt,International Distributor 09,Export sales settlement - synthetic demonstration,USD,33922.78,2027-02-27,Pending
+MFG0059,Outflow,Salaries and Wages,Manufacturing Payroll 06,Employee payroll - synthetic demonstration,ZAR,251567.03,2027-02-28,Approved

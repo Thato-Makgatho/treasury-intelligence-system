@@ -1,0 +1,40 @@
+﻿# Python environments and caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Development backups, QA/import staging, and generated artifacts
+/05_DOCUMENTATION/code_backups/
+/05_DOCUMENTATION/test_reports/
+/03_DATA/backups/
+/03_DATA/processed/
+/03_DATA/companies/*/imports/
+/03_DATA/companies/qa_*/
+/04_DASHBOARD/**/*.png
+/02_PYTHON/*.bak
+
+# Superseded starter files and root-level duplicates
+/_starter_extract/
+/Treasury_Intelligence_Starter.xlsx
+/01_EXCEL_MODEL/Treasury_Intelligence_Starter.xlsx
+/synthetic_transactions.csv
+/validate_transactions.py
+/dashboard_preview.png
+/03_DATA/synthetic/
+/config/test_environments/
+/01_EXCEL_MODEL/Treasury_Intelligence_System_Integrated.xlsx
+~$*
+/05_DOCUMENTATION/

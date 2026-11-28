@@ -1,0 +1,11 @@
+{
+  "Transaction_ID": "Transaction_ID",
+  "Direction": "Direction",
+  "Category": "Category",
+  "Counterparty": "Counterparty",
+  "Description": "Description",
+  "Currency": "Currency",
+  "Amount_FC": "Amount_FC",
+  "Due_Date": "Due_Date",
+  "Payment_Status": "Payment_Status"
+}

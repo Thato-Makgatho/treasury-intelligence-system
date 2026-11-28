@@ -1,0 +1,16 @@
+Currency,Hedge_Ratio,Residual_Open_Ratio,Residual_Open_Exposure_ZAR,Configured_Depreciation_Stress,Pnl_Impact_Under_15pct_ZAR_Depreciation,Pnl_Impact_Under_Configured_Depreciation_ZAR,Note
+EUR,0.0,1.0,-1008480.2974999999,0.18,-151272.04462499998,-181526.45354999998,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+EUR,0.25,0.75,-756360.2231249999,0.18,-113454.03346874999,-136144.84016249998,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+EUR,0.5,0.5,-504240.14874999993,0.18,-75636.02231249999,-90763.22677499999,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+EUR,0.75,0.25,-252120.07437499997,0.18,-37818.011156249995,-45381.613387499994,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+EUR,1.0,0.0,-0.0,0.18,-0.0,-0.0,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+USD,0.0,1.0,-84996.7520000001,0.18,-12749.512800000013,-15299.415360000017,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+USD,0.25,0.75,-63747.56400000007,0.18,-9562.13460000001,-11474.561520000012,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+USD,0.5,0.5,-42498.37600000005,0.18,-6374.756400000007,-7649.707680000009,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+USD,0.75,0.25,-21249.188000000024,0.18,-3187.3782000000033,-3824.8538400000043,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+USD,1.0,0.0,-0.0,0.18,-0.0,-0.0,Illustrative hedge locks the hedged share at the base rate; hedge costs and basis risk excluded.
+PORTFOLIO_PARALLEL_SHOCK,0.0,1.0,,0.18,-164021.557425,-196825.86891,Aggregate of currency-specific impacts; not a cross-currency net exposure.
+PORTFOLIO_PARALLEL_SHOCK,0.25,0.75,,0.18,-123016.16806874999,-147619.4016825,Aggregate of currency-specific impacts; not a cross-currency net exposure.
+PORTFOLIO_PARALLEL_SHOCK,0.5,0.5,,0.18,-82010.7787125,-98412.934455,Aggregate of currency-specific impacts; not a cross-currency net exposure.
+PORTFOLIO_PARALLEL_SHOCK,0.75,0.25,,0.18,-41005.38935625,-49206.4672275,Aggregate of currency-specific impacts; not a cross-currency net exposure.
+PORTFOLIO_PARALLEL_SHOCK,1.0,0.0,,0.18,0.0,0.0,Aggregate of currency-specific impacts; not a cross-currency net exposure.

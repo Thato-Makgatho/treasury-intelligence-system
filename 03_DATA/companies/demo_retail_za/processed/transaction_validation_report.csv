@@ -1,0 +1,101 @@
+﻿Transaction_ID,Direction,Category,Counterparty,Description,Currency,Amount_FC,Due_Date,Payment_Status,Missing_Required_Field,Duplicate_Transaction_ID,Invalid_Direction,Invalid_Currency,Invalid_Status,Non_Positive_Amount,Invalid_Due_Date,Overall_Flag
+RTL0036,Inflow,Franchise Receipt,Franchise Partner 06,Franchise remittance - synthetic demonstration,ZAR,251981.85,2026-12-03,Expected,False,False,False,False,False,False,False,PASS
+RTL0073,Outflow,Inventory Procurement,Local Merchandise Supplier 04,Retail inventory purchase - synthetic demonstration,ZAR,329686.12,2026-12-03,Expected,False,False,False,False,False,False,False,PASS
+RTL0075,Outflow,Tax,South African Revenue Service 03,Tax payment - synthetic demonstration,ZAR,145344.47,2026-12-03,Expected,False,False,False,False,False,False,False,PASS
+RTL0049,Outflow,Imported Merchandise,Global Apparel Supplier 05,Foreign merchandise settlement - synthetic demonstration,USD,16978.25,2026-12-04,Expected,False,False,False,False,False,False,False,PASS
+RTL0001,Inflow,Card Settlement,Acquiring Bank 11,Daily card settlement - synthetic demonstration,ZAR,180764.85,2026-12-06,Approved,False,False,False,False,False,False,False,PASS
+RTL0062,Outflow,Marketing,Retail Marketing Agency 05,Marketing services - synthetic demonstration,ZAR,118001.5,2026-12-06,Expected,False,False,False,False,False,False,False,PASS
+RTL0025,Inflow,E-commerce Settlement,Marketplace Platform 12,Online sales settlement - synthetic demonstration,ZAR,199257.38,2026-12-09,Expected,False,False,False,False,False,False,False,PASS
+RTL0079,Outflow,Imported Merchandise,Global Apparel Supplier 08,Foreign merchandise settlement - synthetic demonstration,USD,21937.9,2026-12-09,Expected,False,False,False,False,False,False,False,PASS
+RTL0041,Inflow,Wholesale Receipt,Wholesale Customer 07,Wholesale account settlement - synthetic demonstration,ZAR,326804.23,2026-12-11,Expected,False,False,False,False,False,False,False,PASS
+RTL0002,Inflow,Store Sales,Retail Store Cluster 12,Store sales receipts - synthetic demonstration,ZAR,423944.49,2026-12-12,Expected,False,False,False,False,False,False,False,PASS
+RTL0024,Inflow,Franchise Receipt,Franchise Partner 05,Franchise remittance - synthetic demonstration,ZAR,127108.4,2026-12-12,Approved,False,False,False,False,False,False,False,PASS
+RTL0085,Outflow,Inventory Procurement,Local Merchandise Supplier 02,Retail inventory purchase - synthetic demonstration,ZAR,347351.82,2026-12-12,Pending,False,False,False,False,False,False,False,PASS
+RTL0088,Outflow,Rent,Property Management 11,Store rental payment - synthetic demonstration,ZAR,166024.18,2026-12-12,Expected,False,False,False,False,False,False,False,PASS
+RTL0050,Outflow,Utilities,Utilities Provider 11,Store utilities payment - synthetic demonstration,ZAR,90797.85,2026-12-13,Pending,False,False,False,False,False,False,False,PASS
+RTL0027,Inflow,Card Settlement,Acquiring Bank 12,Daily card settlement - synthetic demonstration,ZAR,321483.02,2026-12-14,Approved,False,False,False,False,False,False,False,PASS
+RTL0003,Inflow,Wholesale Receipt,Wholesale Customer 09,Wholesale account settlement - synthetic demonstration,ZAR,298277.7,2026-12-15,Approved,False,False,False,False,False,False,False,PASS
+RTL0098,Outflow,Distribution,Regional Logistics Provider 03,Distribution and warehousing - synthetic demonstration,ZAR,140588.33,2026-12-15,Expected,False,False,False,False,False,False,False,PASS
+RTL0051,Outflow,Marketing,Retail Marketing Agency 05,Marketing services - synthetic demonstration,ZAR,62774.43,2026-12-16,Expected,False,False,False,False,False,False,False,PASS
+RTL0029,Inflow,Store Sales,Retail Store Cluster 07,Store sales receipts - synthetic demonstration,ZAR,436930.87,2026-12-17,Expected,False,False,False,False,False,False,False,PASS
+RTL0034,Inflow,Card Settlement,Acquiring Bank 11,Daily card settlement - synthetic demonstration,ZAR,280807.17,2026-12-19,Approved,False,False,False,False,False,False,False,PASS
+RTL0016,Inflow,E-commerce Settlement,Marketplace Platform 03,Online sales settlement - synthetic demonstration,ZAR,266124.15,2026-12-21,Expected,False,False,False,False,False,False,False,PASS
+RTL0021,Inflow,Wholesale Receipt,Wholesale Customer 08,Wholesale account settlement - synthetic demonstration,ZAR,599447.3,2026-12-21,Expected,False,False,False,False,False,False,False,PASS
+RTL0046,Inflow,Store Sales,Retail Store Cluster 10,Store sales receipts - synthetic demonstration,ZAR,402929.63,2026-12-22,Approved,False,False,False,False,False,False,False,PASS
+RTL0052,Outflow,Inventory Procurement,Local Merchandise Supplier 04,Retail inventory purchase - synthetic demonstration,ZAR,298698.43,2026-12-22,Approved,False,False,False,False,False,False,False,PASS
+RTL0070,Outflow,Salaries and Wages,Retail Payroll 01,Employee payroll - synthetic demonstration,ZAR,241359.22,2026-12-22,Approved,False,False,False,False,False,False,False,PASS
+RTL0040,Inflow,Card Settlement,Acquiring Bank 10,Daily card settlement - synthetic demonstration,ZAR,200491.06,2026-12-23,Expected,False,False,False,False,False,False,False,PASS
+RTL0004,Inflow,Store Sales,Retail Store Cluster 12,Store sales receipts - synthetic demonstration,ZAR,442672.61,2026-12-26,Pending,False,False,False,False,False,False,False,PASS
+RTL0081,Outflow,Inventory Procurement,Local Merchandise Supplier 02,Retail inventory purchase - synthetic demonstration,ZAR,359960.1,2026-12-26,Approved,False,False,False,False,False,False,False,PASS
+RTL0033,Inflow,Wholesale Receipt,Wholesale Customer 05,Wholesale account settlement - synthetic demonstration,ZAR,453711.64,2026-12-28,Expected,False,False,False,False,False,False,False,PASS
+RTL0005,Inflow,Store Sales,Retail Store Cluster 09,Store sales receipts - synthetic demonstration,ZAR,399585.25,2026-12-29,Pending,False,False,False,False,False,False,False,PASS
+RTL0031,Inflow,Store Sales,Retail Store Cluster 05,Store sales receipts - synthetic demonstration,ZAR,347486.78,2026-12-29,Pending,False,False,False,False,False,False,False,PASS
+RTL0014,Inflow,Card Settlement,Acquiring Bank 04,Daily card settlement - synthetic demonstration,ZAR,210644.93,2026-12-30,Expected,False,False,False,False,False,False,False,PASS
+RTL0015,Inflow,Card Settlement,Acquiring Bank 11,Daily card settlement - synthetic demonstration,ZAR,194164.41,2026-12-30,Expected,False,False,False,False,False,False,False,PASS
+RTL0022,Inflow,Wholesale Receipt,Wholesale Customer 11,Wholesale account settlement - synthetic demonstration,ZAR,377281.32,2026-12-30,Approved,False,False,False,False,False,False,False,PASS
+RTL0071,Outflow,Utilities,Utilities Provider 01,Store utilities payment - synthetic demonstration,ZAR,73042.22,2026-12-31,Expected,False,False,False,False,False,False,False,PASS
+RTL0053,Outflow,Marketing,Retail Marketing Agency 04,Marketing services - synthetic demonstration,ZAR,124452.87,2027-01-01,Approved,False,False,False,False,False,False,False,PASS
+RTL0063,Outflow,Salaries and Wages,Retail Payroll 04,Employee payroll - synthetic demonstration,ZAR,177281.6,2027-01-01,Expected,False,False,False,False,False,False,False,PASS
+RTL0006,Inflow,Wholesale Receipt,Wholesale Customer 03,Wholesale account settlement - synthetic demonstration,ZAR,485592.43,2027-01-04,Approved,False,False,False,False,False,False,False,PASS
+RTL0077,Outflow,Marketing,Retail Marketing Agency 10,Marketing services - synthetic demonstration,ZAR,113779.51,2027-01-05,Approved,False,False,False,False,False,False,False,PASS
+RTL0096,Outflow,Inventory Procurement,Local Merchandise Supplier 07,Retail inventory purchase - synthetic demonstration,ZAR,257411.33,2027-01-05,Approved,False,False,False,False,False,False,False,PASS
+RTL0100,Outflow,Rent,Property Management 09,Store rental payment - synthetic demonstration,ZAR,129946.31,2027-01-08,Approved,False,False,False,False,False,False,False,PASS
+RTL0054,Outflow,Imported Merchandise,European Brand Supplier 07,Foreign merchandise settlement - synthetic demonstration,EUR,23463.1,2027-01-10,Expected,False,False,False,False,False,False,False,PASS
+RTL0066,Outflow,Distribution,Regional Logistics Provider 09,Distribution and warehousing - synthetic demonstration,ZAR,227224.37,2027-01-10,Approved,False,False,False,False,False,False,False,PASS
+RTL0087,Outflow,Utilities,Utilities Provider 10,Store utilities payment - synthetic demonstration,ZAR,174310.17,2027-01-11,Expected,False,False,False,False,False,False,False,PASS
+RTL0074,Outflow,Imported Merchandise,European Brand Supplier 02,Foreign merchandise settlement - synthetic demonstration,EUR,21578.55,2027-01-12,Pending,False,False,False,False,False,False,False,PASS
+RTL0076,Outflow,Utilities,Utilities Provider 05,Store utilities payment - synthetic demonstration,ZAR,71808.65,2027-01-12,Expected,False,False,False,False,False,False,False,PASS
+RTL0007,Inflow,Franchise Receipt,Franchise Partner 03,Franchise remittance - synthetic demonstration,ZAR,142929.02,2027-01-13,Approved,False,False,False,False,False,False,False,PASS
+RTL0045,Inflow,E-commerce Settlement,Marketplace Platform 11,Online sales settlement - synthetic demonstration,ZAR,220453.64,2027-01-13,Expected,False,False,False,False,False,False,False,PASS
+RTL0055,Outflow,Salaries and Wages,Retail Payroll 09,Employee payroll - synthetic demonstration,ZAR,190459.24,2027-01-14,Expected,False,False,False,False,False,False,False,PASS
+RTL0080,Outflow,Salaries and Wages,Retail Payroll 09,Employee payroll - synthetic demonstration,ZAR,149680.27,2027-01-16,Expected,False,False,False,False,False,False,False,PASS
+RTL0026,Inflow,Wholesale Receipt,Wholesale Customer 01,Wholesale account settlement - synthetic demonstration,ZAR,475907.24,2027-01-17,Expected,False,False,False,False,False,False,False,PASS
+RTL0008,Inflow,Store Sales,Retail Store Cluster 11,Store sales receipts - synthetic demonstration,ZAR,455107.95,2027-01-18,Approved,False,False,False,False,False,False,False,PASS
+RTL0067,Outflow,Inventory Procurement,Local Merchandise Supplier 01,Retail inventory purchase - synthetic demonstration,ZAR,396681.38,2027-01-19,Pending,False,False,False,False,False,False,False,PASS
+RTL0037,Inflow,Card Settlement,Acquiring Bank 02,Daily card settlement - synthetic demonstration,ZAR,199282.12,2027-01-21,Expected,False,False,False,False,False,False,False,PASS
+RTL0032,Inflow,Card Settlement,Acquiring Bank 10,Daily card settlement - synthetic demonstration,ZAR,257515.86,2027-01-22,Expected,False,False,False,False,False,False,False,PASS
+RTL0035,Inflow,Wholesale Receipt,Wholesale Customer 12,Wholesale account settlement - synthetic demonstration,ZAR,461374.89,2027-01-22,Approved,False,False,False,False,False,False,False,PASS
+RTL0056,Outflow,Marketing,Retail Marketing Agency 10,Marketing services - synthetic demonstration,ZAR,124624.95,2027-01-22,Pending,False,False,False,False,False,False,False,PASS
+RTL0090,Outflow,Distribution,Regional Logistics Provider 09,Distribution and warehousing - synthetic demonstration,ZAR,260256.03,2027-01-22,Expected,False,False,False,False,False,False,False,PASS
+RTL0023,Inflow,Store Sales,Retail Store Cluster 11,Store sales receipts - synthetic demonstration,ZAR,219374.89,2027-01-23,Approved,False,False,False,False,False,False,False,PASS
+RTL0094,Outflow,Imported Merchandise,European Brand Supplier 06,Foreign merchandise settlement - synthetic demonstration,EUR,21513.86,2027-01-23,Approved,False,False,False,False,False,False,False,PASS
+RTL0009,Inflow,Wholesale Receipt,Wholesale Customer 06,Wholesale account settlement - synthetic demonstration,ZAR,545195.26,2027-01-26,Approved,False,False,False,False,False,False,False,PASS
+RTL0097,Outflow,Rent,Property Management 09,Store rental payment - synthetic demonstration,ZAR,245876.92,2027-01-26,Approved,False,False,False,False,False,False,False,PASS
+RTL0057,Outflow,Distribution,Regional Logistics Provider 02,Distribution and warehousing - synthetic demonstration,ZAR,240765.02,2027-01-28,Approved,False,False,False,False,False,False,False,PASS
+RTL0084,Outflow,Imported Merchandise,European Brand Supplier 11,Foreign merchandise settlement - synthetic demonstration,EUR,24301.75,2027-01-29,Pending,False,False,False,False,False,False,False,PASS
+RTL0092,Outflow,Inventory Procurement,Local Merchandise Supplier 11,Retail inventory purchase - synthetic demonstration,ZAR,291313.87,2027-01-29,Expected,False,False,False,False,False,False,False,PASS
+RTL0083,Outflow,Utilities,Utilities Provider 05,Store utilities payment - synthetic demonstration,ZAR,78259.13,2027-02-01,Pending,False,False,False,False,False,False,False,PASS
+RTL0010,Inflow,Wholesale Receipt,Wholesale Customer 01,Wholesale account settlement - synthetic demonstration,ZAR,470118.61,2027-02-04,Expected,False,False,False,False,False,False,False,PASS
+RTL0047,Inflow,Franchise Receipt,Franchise Partner 03,Franchise remittance - synthetic demonstration,ZAR,231139.98,2027-02-04,Expected,False,False,False,False,False,False,False,PASS
+RTL0069,Outflow,Imported Merchandise,Global Apparel Supplier 07,Foreign merchandise settlement - synthetic demonstration,USD,27971.7,2027-02-04,Approved,False,False,False,False,False,False,False,PASS
+RTL0048,Inflow,Card Settlement,Acquiring Bank 06,Daily card settlement - synthetic demonstration,ZAR,212022.75,2027-02-05,Expected,False,False,False,False,False,False,False,PASS
+RTL0072,Outflow,Distribution,Regional Logistics Provider 05,Distribution and warehousing - synthetic demonstration,ZAR,266831.57,2027-02-06,Approved,False,False,False,False,False,False,False,PASS
+RTL0058,Outflow,Marketing,Retail Marketing Agency 07,Marketing services - synthetic demonstration,ZAR,109181.78,2027-02-07,Approved,False,False,False,False,False,False,False,PASS
+RTL0068,Outflow,Inventory Procurement,Local Merchandise Supplier 03,Retail inventory purchase - synthetic demonstration,ZAR,247965.57,2027-02-08,Expected,False,False,False,False,False,False,False,PASS
+RTL0038,Inflow,Franchise Receipt,Franchise Partner 01,Franchise remittance - synthetic demonstration,ZAR,271574.13,2027-02-09,Pending,False,False,False,False,False,False,False,PASS
+RTL0059,Outflow,Imported Merchandise,Global Apparel Supplier 04,Foreign merchandise settlement - synthetic demonstration,USD,20051.3,2027-02-09,Expected,False,False,False,False,False,False,False,PASS
+RTL0028,Inflow,Franchise Receipt,Franchise Partner 12,Franchise remittance - synthetic demonstration,ZAR,215063.81,2027-02-11,Pending,False,False,False,False,False,False,False,PASS
+RTL0099,Outflow,Imported Merchandise,Global Apparel Supplier 05,Foreign merchandise settlement - synthetic demonstration,USD,17641.81,2027-02-12,Approved,False,False,False,False,False,False,False,PASS
+RTL0011,Inflow,Store Sales,Retail Store Cluster 11,Store sales receipts - synthetic demonstration,ZAR,468474.77,2027-02-14,Expected,False,False,False,False,False,False,False,PASS
+RTL0030,Inflow,Store Sales,Retail Store Cluster 05,Store sales receipts - synthetic demonstration,ZAR,209578.17,2027-02-16,Expected,False,False,False,False,False,False,False,PASS
+RTL0042,Inflow,Wholesale Receipt,Wholesale Customer 08,Wholesale account settlement - synthetic demonstration,ZAR,291910.67,2027-02-18,Approved,False,False,False,False,False,False,False,PASS
+RTL0019,Inflow,Card Settlement,Acquiring Bank 10,Daily card settlement - synthetic demonstration,ZAR,304508.11,2027-02-19,Expected,False,False,False,False,False,False,False,PASS
+RTL0043,Inflow,Wholesale Receipt,Wholesale Customer 12,Wholesale account settlement - synthetic demonstration,ZAR,419473.29,2027-02-19,Expected,False,False,False,False,False,False,False,PASS
+RTL0064,Outflow,Imported Merchandise,European Brand Supplier 10,Foreign merchandise settlement - synthetic demonstration,EUR,24989.43,2027-02-19,Approved,False,False,False,False,False,False,False,PASS
+RTL0044,Inflow,Store Sales,Retail Store Cluster 09,Store sales receipts - synthetic demonstration,ZAR,255004.28,2027-02-20,Approved,False,False,False,False,False,False,False,PASS
+RTL0012,Inflow,E-commerce Settlement,Marketplace Platform 02,Online sales settlement - synthetic demonstration,ZAR,233140.09,2027-02-21,Expected,False,False,False,False,False,False,False,PASS
+RTL0060,Outflow,Marketing,Retail Marketing Agency 03,Marketing services - synthetic demonstration,ZAR,95243.72,2027-02-21,Approved,False,False,False,False,False,False,False,PASS
+RTL0082,Outflow,Tax,South African Revenue Service 06,Tax payment - synthetic demonstration,ZAR,355290.86,2027-02-21,Approved,False,False,False,False,False,False,False,PASS
+RTL0086,Outflow,Distribution,Regional Logistics Provider 10,Distribution and warehousing - synthetic demonstration,ZAR,105585.02,2027-02-21,Approved,False,False,False,False,False,False,False,PASS
+RTL0089,Outflow,Imported Merchandise,Global Apparel Supplier 08,Foreign merchandise settlement - synthetic demonstration,USD,15660.05,2027-02-21,Approved,False,False,False,False,False,False,False,PASS
+RTL0093,Outflow,Tax,South African Revenue Service 10,Tax payment - synthetic demonstration,ZAR,203682.09,2027-02-21,Expected,False,False,False,False,False,False,False,PASS
+RTL0013,Inflow,Franchise Receipt,Franchise Partner 01,Franchise remittance - synthetic demonstration,ZAR,103611.69,2027-02-22,Approved,False,False,False,False,False,False,False,PASS
+RTL0017,Inflow,Store Sales,Retail Store Cluster 07,Store sales receipts - synthetic demonstration,ZAR,243968.07,2027-02-23,Approved,False,False,False,False,False,False,False,PASS
+RTL0091,Outflow,Rent,Property Management 09,Store rental payment - synthetic demonstration,ZAR,106560.22,2027-02-24,Expected,False,False,False,False,False,False,False,PASS
+RTL0039,Inflow,Store Sales,Retail Store Cluster 02,Store sales receipts - synthetic demonstration,ZAR,220932.42,2027-02-25,Expected,False,False,False,False,False,False,False,PASS
+RTL0065,Outflow,Inventory Procurement,Local Merchandise Supplier 12,Retail inventory purchase - synthetic demonstration,ZAR,262104.59,2027-02-25,Expected,False,False,False,False,False,False,False,PASS
+RTL0020,Inflow,Card Settlement,Acquiring Bank 07,Daily card settlement - synthetic demonstration,ZAR,344990.44,2027-02-26,Approved,False,False,False,False,False,False,False,PASS
+RTL0018,Inflow,Wholesale Receipt,Wholesale Customer 06,Wholesale account settlement - synthetic demonstration,ZAR,299856.38,2027-02-27,Approved,False,False,False,False,False,False,False,PASS
+RTL0078,Outflow,Rent,Property Management 07,Store rental payment - synthetic demonstration,ZAR,257139.69,2027-02-27,Approved,False,False,False,False,False,False,False,PASS
+RTL0095,Outflow,Rent,Property Management 09,Store rental payment - synthetic demonstration,ZAR,95241.65,2027-02-27,Approved,False,False,False,False,False,False,False,PASS
+RTL0061,Outflow,Inventory Procurement,Local Merchandise Supplier 04,Retail inventory purchase - synthetic demonstration,ZAR,246261.68,2027-02-28,Expected,False,False,False,False,False,False,False,PASS

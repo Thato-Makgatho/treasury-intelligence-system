@@ -1,0 +1,36 @@
+﻿{
+    "schema_version":  "1.0",
+    "company":  {
+                    "company_id":  "demo_manufacturing_za",
+                    "legal_name":  "Demo Manufacturing Company",
+                    "industry":  "manufacturing",
+                    "base_currency":  "ZAR",
+                    "timezone":  "Africa/Johannesburg"
+                },
+    "treasury":  {
+                     "forecast_horizon_weeks":  13,
+                     "opening_cash":  5000000.00,
+                     "minimum_liquidity":  3000000.00
+                 },
+    "fx":  {
+               "rates_to_base":  {
+                                     "ZAR":  1.0,
+                                     "USD":  17.65,
+                                     "EUR":  20.15
+                                 },
+               "depreciation_stress_pct":  0.18
+           },
+    "credit_facility":  {
+                            "enabled":  true,
+                            "facility_limit":  1500000.00,
+                            "annual_interest_rate":  0.125
+                        },
+    "data":  {
+                 "input_format":  "csv",
+                 "transactions_file":  "03_DATA/companies/demo_manufacturing_za/raw/transactions.csv"
+             },
+    "metadata":  {
+                     "data_classification":  "synthetic_demo",
+                     "assumptions_status":  "illustrative"
+                 }
+}

@@ -1,0 +1,12 @@
+Transaction_ID,Due_Date,Week_Start,Direction,Category,Counterparty,Currency,Amount_FC,FX_Rate_ZAR,Amount_ZAR_Base,Payment_Status
+RTL0049,2026-12-04,2026-11-30,Outflow,Imported Merchandise,Global Apparel Supplier 05,USD,16978.25,17.5,297119.375,Expected
+RTL0079,2026-12-09,2026-12-07,Outflow,Imported Merchandise,Global Apparel Supplier 08,USD,21937.9,17.5,383913.25,Expected
+RTL0054,2027-01-10,2027-01-04,Outflow,Imported Merchandise,European Brand Supplier 07,EUR,23463.1,20.0,469262.0,Expected
+RTL0074,2027-01-12,2027-01-11,Outflow,Imported Merchandise,European Brand Supplier 02,EUR,21578.55,20.0,431571.0,Pending
+RTL0094,2027-01-23,2027-01-18,Outflow,Imported Merchandise,European Brand Supplier 06,EUR,21513.86,20.0,430277.2,Approved
+RTL0084,2027-01-29,2027-01-25,Outflow,Imported Merchandise,European Brand Supplier 11,EUR,24301.75,20.0,486035.0,Pending
+RTL0069,2027-02-04,2027-02-01,Outflow,Imported Merchandise,Global Apparel Supplier 07,USD,27971.7,17.5,489504.75,Approved
+RTL0059,2027-02-09,2027-02-08,Outflow,Imported Merchandise,Global Apparel Supplier 04,USD,20051.3,17.5,350897.75,Expected
+RTL0099,2027-02-12,2027-02-08,Outflow,Imported Merchandise,Global Apparel Supplier 05,USD,17641.81,17.5,308731.67500000005,Approved
+RTL0064,2027-02-19,2027-02-15,Outflow,Imported Merchandise,European Brand Supplier 10,EUR,24989.43,20.0,499788.6,Approved
+RTL0089,2027-02-21,2027-02-15,Outflow,Imported Merchandise,Global Apparel Supplier 08,USD,15660.05,17.5,274050.875,Approved
