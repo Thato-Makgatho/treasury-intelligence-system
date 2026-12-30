@@ -1,6 +1,10 @@
-﻿# Treasury Intelligence System
+# Treasury Intelligence System
 
 A Python-based treasury analytics prototype with a read-only Streamlit dashboard. It demonstrates how a finance team could bring short-term cash forecasting, foreign-exchange (FX) exposure analysis, payment monitoring, and revolving-credit-facility (RCF) scenarios into one workflow.
+
+## Live demonstration
+
+[Open the Treasury Intelligence dashboard](https://treasuryintelligence.streamlit.app/)
 
 > **Demonstration only:** The two example companies, transaction records, exchange rates, balances, facility terms, and scenario assumptions are fictional and synthetic. This project is not connected to a bank, payment rail, live market feed, or production treasury-management system. It does not initiate or approve payments, execute hedges, or provide professional financial advice.
 
@@ -56,9 +60,11 @@ The dashboard reads the generated CSV outputs under `03_DATA/companies/`. The sa
 
 ## Validation notes
 
-The development checks recorded for this prototype include integrated regression runs for both demonstration company configurations, dashboard compile/AppTest checks, and six FX sensitivity interpretation checks covering positive, negative, and zero exposure/shock cases. The latest FX interpretation regression completed for both company configurations.
+The development checks recorded for this prototype include integrated regression runs for both demonstration company configurations, dashboard compile/AppTest checks, and six FX sensitivity interpretation checks covering positive, negative, and zero exposure/shock cases. The latest recorded FX interpretation regression completed for both company configurations.
 
-**Known validation limitation:** the eligible FX exposure universe has not yet been independently reconstructed from raw transactions as a separate cross-check. FX outputs should therefore be treated as prototype calculations against synthetic inputs, not as independently certified treasury results.
+**Validation limitation:** the eligible FX exposure universe has not yet been independently reconstructed from raw transactions as a separate cross-check. FX outputs should therefore be treated as prototype calculations against synthetic inputs, not as independently certified treasury results.
+
+This public repository snapshot does not currently include a dedicated standalone `tests/` directory or a GitHub Actions test-CI workflow. The recorded development checks above should not be interpreted as a continuously verified CI test suite. Adding repeatable automated tests and a CI workflow is a planned quality improvement.
 
 ## Scope and limitations
 
@@ -69,4 +75,4 @@ The development checks recorded for this prototype include integrated regression
 
 ## Current status
 
-Portfolio prototype under active development. Planned improvements include the independent raw-transaction FX exposure cross-check, additional automated tests, deployment of the dashboard, and further documentation of model assumptions and controls.
+Portfolio prototype under active development. Planned improvements include the independent raw-transaction FX exposure cross-check, repeatable automated tests, deployment validation, and further documentation of model assumptions and controls.
